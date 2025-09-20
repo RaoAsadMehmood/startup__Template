@@ -1,0 +1,347 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    border: border-box;
+    overflow-x: hidden;
+}
+
+.hero_section {
+    background: #FFDDB5;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.hero_section img {
+    height: 100vh;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+.content-para {
+    color: #FF9407;
+    font-weight: bold;
+}
+
+.content span {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.content-para2 {
+    font-size: larger;
+    font-weight: bold;
+}
+
+.content button {
+    padding: 15px 30px;
+    background: #FF9407;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    border: none;
+}
+
+.about-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.about-section p{
+    font-weight: bold;
+    font-size: 50px;
+    font-family: serif;
+    font-style: italic;
+}
+
+.about-section span {
+    font-size: large;
+}
+
+.contact-section {
+    border: 1px solid black;
+    width: 20%;
+    height: 40%;
+    padding: 10px 20px;
+    text-align: center;
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.main-2 {
+    margin-top: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.contact-section button {
+    padding: 10px 20px;
+    background: #FF9407;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.contact-section button:hover {
+    background: black;
+    cursor: pointer;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 10px;
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.1);
+}
+
+.contact-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+    font-family: serif;
+    font-style: italic;
+}
+
+.contact-section h1:hover {
+    color: #FF9407;
+    cursor: pointer;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: serif;
+    font-style: italic;
+    transition: all 0.5s ease-in-out;
+}
+
+.blog-section {
+    background-color: #FF9407;
+    width: 100%;
+    height: 80vh;
+}
+
+.blog-section h2 {
+    text-align: center;
+    font: 'josefin' sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+    padding-top: 8%;
+}
+
+.blog-section p {
+    text-align: center;
+    color: white;
+    font-size: large;
+}
+
+.card-section {
+    border: 1px solid black;
+    width: 20%;
+    text-align: center;
+}
+
+.btn {
+    border: 1px solid black;
+    text-align: center;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.card-section h1 {
+    font-family: 'josefin' sans-serif;
+}
+
+.getstarted {
+    padding: 10px 20px;
+    background: #FF9407;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.main-3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.main-4 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.getstarted:hover {
+    background: black;
+    cursor: pointer;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 10px;
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.0);
+}
+
+.features h1 {
+    font-family: 'josefin' sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    margin-top: 60px;
+}
+
+.features-2 {
+    width: 70vh;
+    height: 30vh;
+    margin-top: 30px;
+}
+
+
+.accordion-container {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-left: 130px;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.accordion-header:hover {
+    background-color: #f9f9f9;
+}
+
+.accordion-header.active {
+    background-color: #e6e6e6;
+}
+
+.accordion-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.accordion-icon {
+    width: 20px;
+    height: 20px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23888"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>');
+    background-size: cover;
+    transition: transform 0.3s ease;
+}
+
+.accordion-header.active .accordion-icon {
+    transform: rotate(45deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    padding: 0 25px;
+    box-sizing: border-box;
+}
+
+.accordion-content.open {
+    max-height: 500px; /* Adjust as needed */
+    padding: 20px 25px;
+}
+
+.accordion-content p {
+    margin: 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 480px) {
+    .accordion-header {
+        padding: 15px 20px;
+    }
+    .accordion-content {
+         padding: 0 20px;
+    }
+    .accordion-content.open {
+         padding: 15px 20px;
+    }
+}
+
+.accordion-section {
+    margin-top: 15%;
+    background-image: url('section-bg1.jpg');
+    height: 79vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding-right: 70px;
+}
+
+.accordion-section-1 {
+    border: 1px solid white;
+    background-color: white;
+    text-align: justify;
+    width: 40%;
+    height: 50%;
+}
+
+.accordion-section-1 span {
+    font-size: 10px;
+    color: #666;
+}
+
+.our-latest {
+    text-align: center;
+    margin-top: 30px;
+    font-family: 'josefin' sans-serif;
+    font-style: italic;
+}
+
+.card-item {
+    width: 70vh;
+    height: 70vh;
+}
+
+.main-5{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 5%;
+    margin-left: 8%;
+}
